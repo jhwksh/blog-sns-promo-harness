@@ -81,6 +81,11 @@ def call_json(prompt, step, demo_answer):
                 raise LLMError("AI 답이 JSON이 아니다: " + text[:120])
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}"
+            try:
+                detail = json.loads(e.read().decode("utf-8", "replace")).get("error", {}).get("message", "")
+                last += f" [{model}] {detail[:300]}"
+            except Exception:  # noqa: BLE001
+                pass
             if e.code == 404 and attempt < 2:
                 try:
                     model = pick_model(key)
