@@ -16,7 +16,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 from suggest import fetch as suggest_fetch  # noqa: E402
 
-BANNED = ["결혼", "신혼", "남편", "아내", "프러포즈", "연애", "wedding", "husband", "wife", "honeymoon", "proposal"]
+# 글쓴이 본인 이야기로 읽히는 표현만 막는다(지어낸 커플 같은 가정 장면은 허용)
+BANNED = [r"\bmy (wife|husband|fianc[eé]e?|girlfriend|boyfriend|wedding|honeymoon)\b", r"\bwe (got married|married)\b",
+          r"\bI (got married|proposed)\b", r"(내|우리) (아내|남편|와이프|여자친구|남자친구|결혼|신혼|프러포즈)", r"(결혼|프러포즈)(했|한 날)"]
 KNOWN_ROOMS = ["Virtual Seoul Café", "Campfire Korean Saju"]
 
 
@@ -85,9 +87,10 @@ def review(res, post_text, keywords):
         issues.append("인스타 캡션 첫 125자에 키워드가 없다")
     blob = " ".join([sh.get("title", ""), sh.get("description", ""), ig.get("caption", ""), th.get("text", "")] +
                     [s.get("caption", "") for s in res.get("shots", [])])
-    for w in BANNED:
-        if w.lower() in blob.lower():
-            issues.append(f"사생활 관련 단어가 들어갔다: {w}")
+    for pat in BANNED:
+        m = re.search(pat, blob, re.I)
+        if m:
+            issues.append(f"글쓴이 본인 사생활로 읽히는 표현이 들어갔다: {m.group(0)}")
     for num in sorted(set(re.findall(r"\d[\d,:.]*\d|\d", blob))):
         if num not in post_text and num not in ("1", "2", "3"):
             issues.append(f"숫자 '{num}'가 블로그 글에 없다 (AI가 지어냈을 수 있다)")
