@@ -11,6 +11,7 @@
 """
 import json
 import os
+import re
 import time
 import urllib.error
 import urllib.request
@@ -27,22 +28,29 @@ class LLMError(Exception):
 _picked = {}
 
 
-def pick_model(key):
-    """모델 이름이 404일 때, 이 키로 쓸 수 있는 flash 모델을 서버가 직접 찾는다(키는 밖으로 안 나간다)."""
-    if "m" in _picked:
-        return _picked["m"]
+def candidate_models(key):
+    """이 키로 쓸 수 있는 flash 모델 후보를 좋은 순서로 돌려준다 (키는 밖으로 안 나간다)."""
+    if "list" in _picked:
+        return _picked["list"]
     req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
                                  headers={"x-goog-api-key": key})
     with urllib.request.urlopen(req, timeout=30) as r:
         models = json.loads(r.read().decode("utf-8")).get("models", [])
-    bad = ("lite", "image", "tts", "live", "audio", "embedding", "robotics", "computer", "preview", "exp", "thinking")
-    ok = [m["name"].split("/")[-1] for m in models
-          if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in m["name"]
-          and not any(b in m["name"] for b in bad)]
-    if not ok:
+    names = [m["name"].split("/")[-1] for m in models
+             if "generateContent" in m.get("supportedGenerationMethods", [])]
+    bad = ("lite", "image", "tts", "live", "audio", "embedding", "robotics", "computer", "omni", "exp", "thinking", "vision")
+    flash = [n for n in names if "flash" in n and not any(b in n for b in bad)]
+
+    def ver(n):
+        m = re.match(r"gemini-(\d+(?:\.\d+)?)-flash(?:-(\w+))?$", n)
+        return (0, 0.0) if not m else (1 if not m.group(2) else 0, float(m.group(1)))
+    stable = sorted([n for n in flash if re.match(r"gemini-\d+(\.\d+)?-flash$", n)], key=ver, reverse=True)
+    rest = sorted([n for n in flash if n not in stable])
+    cands = (stable + rest)[:5]
+    if not cands:
         raise LLMError("이 키로 쓸 수 있는 flash 모델을 찾지 못했다")
-    _picked["m"] = sorted(ok)[-1]
-    return _picked["m"]
+    _picked["list"] = cands
+    return cands
 
 
 def mode():
@@ -65,7 +73,9 @@ def call_json(prompt, step, demo_answer):
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.8}}).encode()
     headers = {"Content-Type": "application/json", "x-goog-api-key": key}
     last = None
-    for attempt in range(3):
+    tried = set()
+    for attempt in range(7):
+        tried.add(model)
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             req = urllib.request.Request(url, data=body, headers=headers)
@@ -75,6 +85,7 @@ def call_json(prompt, step, demo_answer):
             um = data.get("usageMetadata", {})
             usage = _usage(um.get("promptTokenCount", 0), um.get("candidatesTokenCount", 0), False)
             usage["model"] = model
+            _picked["m"] = model
             try:
                 return json.loads(text), usage
             except ValueError:
@@ -83,17 +94,21 @@ def call_json(prompt, step, demo_answer):
             last = f"HTTP {e.code}"
             try:
                 detail = json.loads(e.read().decode("utf-8", "replace")).get("error", {}).get("message", "")
-                last += f" [{model}] {detail[:300]}"
+                last += f" [{model}] {detail[:200]}"
             except Exception:  # noqa: BLE001
-                pass
-            if e.code == 404 and attempt < 2:
+                detail = ""
+            quota = e.code == 429 and ("quota" in detail.lower() or "limit: 0" in detail.lower())
+            if e.code == 404 or quota:           # 이 모델은 못 쓴다 → 다음 후보로
                 try:
-                    model = pick_model(key)
+                    nxt = [m for m in candidate_models(key) if m not in tried]
                 except (urllib.error.URLError, LLMError, ValueError):
                     raise LLMError(f"AI 호출 실패: {last} (모델 목록 조회도 실패)")
-                continue
-            if e.code in (429, 500, 502, 503) and attempt == 0:
-                time.sleep(2)
+                if nxt:
+                    model = nxt[0]
+                    continue
+                raise LLMError(f"AI 호출 실패: {last} (다른 후보 모델도 없다)")
+            if e.code in (429, 500, 502, 503) and attempt < 2:
+                time.sleep(3)
                 continue
             raise LLMError(f"AI 호출 실패: {last}")
         except (urllib.error.URLError, TimeoutError, KeyError, IndexError) as e:
