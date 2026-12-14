@@ -2,8 +2,8 @@
 
 블로그 글 주소를 넣으면 **키워드 → 문구 → 영상 요청서 → 검수**를 자동으로 만들고, **사람이 승인해야** 끝나는 에이전트 워크플로 서비스. 서비스는 SNS에 게시하지 않는다. 게시는 사람이 직접 한다.
 
-- 배포 주소: (배포 후 여기에 적기)
-- 문서: [PRD](docs/PRD.md) · [평가](docs/EVAL.md) · [인수인계](docs/HANDOFF.md)
+- 배포 주소: https://blog-sns-promo-harness.onrender.com (무료 서버라 첫 접속에 50초쯤 걸릴 수 있다)
+- 문서: [PRD](docs/PRD.md) · [평가](docs/EVAL.md) (원자료: docs/eval/eval_raw.json) · [인수인계](docs/HANDOFF.md)
 - 스크린샷: `docs/screenshots/` (배포 후 추가)
 
 ## 왜 만들었나

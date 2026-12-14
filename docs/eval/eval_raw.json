@@ -1,0 +1,854 @@
+[
+ {
+  "url": "deoksugung(paste)",
+  "A": {
+   "title": "# 01 키워드 분석 — 덕수궁 야간 산책·돌담길 (v2, 장소 중심)",
+   "setting": "A",
+   "keywords": [
+    {
+     "keyword": "deoksugung palace at night",
+     "hook": "",
+     "evidence": true,
+     "sources": [
+      "google",
+      "youtube"
+     ],
+     "in_post": "phrase"
+    },
+    {
+     "keyword": "deoksugung stone wall road",
+     "hook": "",
+     "evidence": true,
+     "sources": [
+      "google",
+      "youtube"
+     ],
+     "in_post": "phrase"
+    },
+    {
+     "keyword": "deoksugung palace tickets",
+     "hook": "",
+     "evidence": true,
+     "sources": [
+      "google"
+     ],
+     "in_post": "phrase"
+    }
+   ],
+   "kw_evidence": "3/3",
+   "issues": [
+    "쇼츠 해시태그는 2~3개여야 한다 (현재 5개)",
+    "인스타 캡션 첫 125자에 키워드가 없다",
+    "숫자 '0.75'가 블로그 글에 없다 (AI가 지어냈을 수 있다)",
+    "첫 컷에는 자막을 넣지 않는다",
+    "컷 4 자막이 너무 길다"
+   ],
+   "n_issues": 5,
+   "usage": {
+    "tokens_in": 2566,
+    "tokens_out": 1003,
+    "model": "gemini-3.8-flash",
+    "demo": false,
+    "cost_usd": 0.003277
+   },
+   "sec": 30.3,
+   "result": {
+    "keywords": [
+     "deoksugung palace at night",
+     "deoksugung stone wall road",
+     "deoksugung palace tickets"
+    ],
+    "shorts": {
+     "title": "Seoul Palace Night Walk for Just ₩1,000 ✨ Deoksugung Guide",
+     "description": "Looking for an affordable and magical night view in Seoul? Deoksugung Palace stays open until 21:00 for only ₩1,000! Don't forget the famous stone wall road and guard ceremony tips. Check the link for the full guide!",
+     "hashtags": [
+      "#DeoksugungPalace",
+      "#SeoulNightView",
+      "#SeoulTravel",
+      "#DeoksugungStoneWallRoad",
+      "#KoreaTravelTips"
+     ]
+    },
+    "instagram": {
+     "caption": "Experience Seoul's palace magic under the city lights for only ₩1,000 🌙✨\n\nUnlike other major palaces, Deoksugung stays open until 21:00 (last entry at 20:00), making it the perfect post-dinner night walk!\n\n💡 Quick visitor essentials:\n• Ticket: ₩1,000 (Free for Hanbok wearers & last Wednesday of each month)\n• Night view: Western-style Seokjojeon illuminated against modern skyscrapers\n• Guard Changing Ceremony: Tue–Sun 11:00 & 14:00 (Daehanmun gate, free!)\n• Closed on: Mondays\n• Location: City Hall Station (Line 1 & 2), Exit 2\n\nPlus, discover the urban legend behind the romantic Stone Wall Road (Doldam-gil) right outside the walls! 🍂\n\nRead our full night guide & helpful Korean phrases via the link in bio!"
+    },
+    "threads": {
+     "text": "Visiting Seoul? You can walk through an illuminated royal palace at night for just ₩1,000 ($0.75)! ✨\n\nDeoksugung Palace is open until 21:00 (last entry 20:00, closed Mondays). No special night tour reservation needed. Just step right out of City Hall Station Exit 2.\n\nFull guide on hours, guard ceremony times, and the breakup myth of the Stone Wall Road on the blog 🔗"
+    },
+    "shots": [
+     {
+      "no": 1,
+      "sec": 3,
+      "photo": "Illuminated Seokjojeon Western building framed by traditional palace eaves and modern night skyscrapers",
+      "character": "Traveler holding a ₩1,000 bill pointing toward the palace gate",
+      "caption": "A royal night walk in Seoul for just ₩1,000?"
+     },
+     {
+      "no": 2,
+      "sec": 3,
+      "photo": "Daehanmun gate ticket booth and entrance area lit up in the evening",
+      "character": "Traveler walking past the ticket booth, looking at a watch showing 19:30",
+      "caption": "Open until 21:00! (Last entry 20:00, closed Mondays)"
+     },
+     {
+      "no": 3,
+      "sec": 3,
+      "photo": "Royal guard changing ceremony in front of Daehanmun during the daytime",
+      "character": "Royal guards in colorful uniforms standing in formation",
+      "caption": "Catch the Royal Guard Ceremony at 11:00 & 14:00 (Tue-Sun)"
+     },
+     {
+      "no": 4,
+      "sec": 3,
+      "photo": "Lantern-lit Deoksugung Stone Wall Road curving quietly outside the palace",
+      "character": "Couple walking down Doldam-gil road at dusk",
+      "caption": "Stroll the iconic Stone Wall Road—dare to test the couple breakup myth?"
+     },
+     {
+      "no": 5,
+      "sec": 3,
+      "photo": "Glowing night scenery of Deoksugung Palace courtyard with blog URL overlay",
+      "character": "Traveler waving phone with the blog guide open",
+      "caption": "Plan your night walk! Check the full guide in the description 🔗"
+     }
+    ]
+   }
+  },
+  "B": null
+ },
+ {
+  "url": "https://www.jhwlab.com/2026/12/seoul-lantern-festival-christmas-market-2026.html",
+  "A": {
+   "title": "Seoul Lantern Festival & Gwanghwamun Christmas Market 2026: Dates, Walking Route and My Cheonggyecheon Memories",
+   "setting": "A",
+   "keywords": [
+    {
+     "keyword": "seoul lantern festival 2026",
+     "hook": "",
+     "evidence": true,
+     "sources": [
+      "google",
+      "youtube"
+     ],
+     "in_post": "words"
+    },
+    {
+     "keyword": "gwanghwamun christmas market",
+     "hook": "",
+     "evidence": true,
+     "sources": [
+      "google",
+      "youtube"
+     ],
+     "in_post": "phrase"
+    },
+    {
+     "keyword": "seoul winter travel",
+     "hook": "",
+     "evidence": true,
+     "sources": [
+      "google",
+      "youtube"
+     ],
+     "in_post": "words"
+    }
+   ],
+   "kw_evidence": "3/3",
+   "issues": [
+    "쇼츠 해시태그는 2~3개여야 한다 (현재 5개)",
+    "인스타 캡션 첫 125자에 키워드가 없다",
+    "숫자 '100'가 블로그 글에 없다 (AI가 지어냈을 수 있다)",
+    "첫 컷에는 자막을 넣지 않는다",
+    "컷 2 자막이 너무 길다"
+   ],
+   "n_issues": 5,
+   "usage": {
+    "tokens_in": 1975,
+    "tokens_out": 978,
+    "model": "gemini-3.8-flash",
+    "demo": false,
+    "cost_usd": 0.003037
+   },
+   "sec": 77.7,
+   "result": {
+    "keywords": [
+     "Seoul Lantern Festival 2026",
+     "Gwanghwamun Christmas Market",
+     "Seoul winter travel"
+    ],
+    "shorts": {
+     "title": "Best Route: Seoul Lantern Festival & Christmas Market 🎄✨",
+     "description": "Planning your winter night in Seoul? Experience the Gwanghwamun Christmas Market and the Seoul Lantern Festival in one easy, free walking route! Here is the local tip you need to know before you go.",
+     "hashtags": [
+      "#SeoulLanternFestival",
+      "#GwanghwamunChristmasMarket",
+      "#SeoulTravel",
+      "#Cheonggyecheon",
+      "#KoreaWinter"
+     ]
+    },
+    "instagram": {
+     "caption": "Visiting Seoul this winter? ❄️ Don't miss two of the city's best FREE night events happening side-by-side!\n\n✨ Seoul Lantern Festival: Dec 11, 2026 – Jan 31, 2027 (Cheonggyecheon Stream)\n🎄 Gwanghwamun Christmas Market: Dec 11, 2026 – Jan 10, 2027 (Gwanghwamun Square)\n\n🚶 Local Pro-Tip Walking Route:\nAlways start at Gwanghwamun Christmas Market first! It closes earlier (around 10 PM), then take the easy 10-minute walk down to Cheonggye Plaza where the lanterns stay glowing until 11 PM.\n\n🧤 Survival tip: Cheonggyecheon is below street level right along the water, meaning the wind feels much colder than forecast. Grab hand warmers and warm up at a cozy cafe nearby!\n\nSave this post for your upcoming Seoul itinerary 📌\n\n#SeoulLanternFestival #Gwanghwamun #SeoulTravel #CheonggyecheonStream #VisitSeoul #WinterInKorea"
+    },
+    "threads": {
+     "text": "Visiting Seoul this winter? Two major events kick off Dec 11, 2026: Gwanghwamun Christmas Market and the Seoul Lantern Festival at Cheonggyecheon. Both are 100% free! Pro-tip: Always visit the market first because it closes earlier (around 10 PM), then head to the stream to see the lanterns lit up until 11 PM. Bundle up—stream-level wind is freezing! ❄️☕"
+    },
+    "shots": [
+     {
+      "no": 1,
+      "sec": 3,
+      "photo": "Festive wide shot of Gwanghwamun Square illuminated at dusk with winter crowds",
+      "character": "Traveler bundled up in a winter coat smiling at the camera",
+      "caption": "Visiting Seoul this winter? Do these 2 free night events in one walk!"
+     },
+     {
+      "no": 2,
+      "sec": 3,
+      "photo": "Cozy wooden Christmas market booths with holiday decor and lights",
+      "character": "Traveler browsing handmade gifts and festive street snacks",
+      "caption": "Stop 1: Gwanghwamun Christmas Market (Start here, closes earlier around 10 PM)"
+     },
+     {
+      "no": 3,
+      "sec": 3,
+      "photo": "Cheonggye Plaza illuminated staircase leading down toward the glowing water",
+      "character": "Traveler walking down the stairs into the lit stream walkway",
+      "caption": "Stop 2: Cheonggyecheon Stream Lantern Festival (Open until 11 PM!)"
+     },
+     {
+      "no": 4,
+      "sec": 3,
+      "photo": "Vibrant, giant glowing lanterns floating along the Cheonggyecheon waterway",
+      "character": "Traveler snapping photos of illuminated lanterns with a phone",
+      "caption": "Completely free entry, no reservations or tickets needed ✨"
+     },
+     {
+      "no": 5,
+      "sec": 3,
+      "photo": "Warm, softly lit Seoul cafe window with steam rising from a hot coffee cup",
+      "character": "Traveler warming freezing hands around a hot Americano mug",
+      "caption": "Stream wind is icy cold—grab a hand warmer & end at a warm cafe ☕"
+     }
+    ]
+   }
+  },
+  "B": {
+   "id": "4a78a3ea",
+   "url": "https://www.jhwlab.com/2026/12/seoul-lantern-festival-christmas-market-2026.html",
+   "status": "waiting_approval",
+   "round": 1,
+   "steps": [
+    {
+     "name": "글 가져오기",
+     "status": "done",
+     "round": 0
+    },
+    {
+     "name": "키워드 근거 확인(코드)",
+     "status": "done",
+     "round": 0
+    },
+    {
+     "name": "문구·영상 요청서",
+     "status": "done",
+     "round": 1
+    },
+    {
+     "name": "검수(코드)",
+     "status": "done",
+     "round": 1
+    }
+   ],
+   "log": [
+    {
+     "t": 0.5,
+     "step": "글 가져오기",
+     "event": "완료",
+     "sec": 0.47,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 53.8,
+     "step": "키워드 후보",
+     "event": "AI 호출",
+     "sec": 53.36,
+     "tokens_in": 1991,
+     "tokens_out": 382,
+     "cost_usd": 0.001552,
+     "note": "gemini-3.8-flash"
+    },
+    {
+     "t": 54.9,
+     "step": "키워드 근거 확인(코드)",
+     "event": "완료",
+     "sec": 54.39,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 182.5,
+     "step": "문구·영상 요청서",
+     "event": "AI 호출",
+     "sec": 127.61,
+     "tokens_in": 2244,
+     "tokens_out": 976,
+     "cost_usd": 0.003113,
+     "note": "gemini-3.8-flash"
+    },
+    {
+     "t": 182.5,
+     "step": "문구·영상 요청서",
+     "event": "완료",
+     "sec": 127.61,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 182.5,
+     "step": "검수(코드)",
+     "event": "완료",
+     "sec": 0.0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 182.5,
+     "step": "검수(코드)",
+     "event": "통과",
+     "sec": 0.0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 182.5,
+     "step": "사람 승인",
+     "event": "대기",
+     "sec": 0.0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    }
+   ],
+   "result": {
+    "title": "Seoul Lantern Festival & Gwanghwamun Christmas Market 2026: Dates, Walking Route and My Cheonggyecheon Memories",
+    "keywords": [
+     {
+      "keyword": "seoul lantern festival 2026",
+      "hook": "Don't freeze wondering where to go—here is everything you need to experience the magical Seoul Lantern Festival 2026!",
+      "evidence": true,
+      "sources": [
+       "google",
+       "youtube"
+      ],
+      "in_post": "words"
+     },
+     {
+      "keyword": "gwanghwamun christmas market dates",
+      "hook": "Plan your festive evening perfectly with the official Gwanghwamun Christmas Market dates and opening hours.",
+      "evidence": true,
+      "sources": [
+       "google"
+      ],
+      "in_post": "words"
+     },
+     {
+      "keyword": "cheonggyecheon winter festival walk",
+      "hook": "Wrap up warm and lose yourself in this breathtaking Cheonggyecheon winter festival walk.",
+      "evidence": false,
+      "sources": [],
+      "in_post": "words"
+     },
+     {
+      "keyword": "seoul winter night events",
+      "hook": "Looking for unforgettable budget-friendly fun? Discover the top free Seoul winter night events this season.",
+      "evidence": false,
+      "sources": [],
+      "in_post": "words"
+     },
+     {
+      "keyword": "seoul lantern festival tickets",
+      "hook": "Good news for your travel budget: you don't need any Seoul Lantern Festival tickets to enjoy the magic!",
+      "evidence": true,
+      "sources": [
+       "google"
+      ],
+      "in_post": "words"
+     },
+     {
+      "keyword": "gwanghwamun christmas market hours",
+      "hook": "Avoid the heartbreak of closed stalls by checking the exact Gwanghwamun Christmas Market hours before you go.",
+      "evidence": true,
+      "sources": [
+       "google"
+      ],
+      "in_post": "words"
+     },
+     {
+      "keyword": "seoul christmas walking route",
+      "hook": "Follow this cozy Seoul Christmas walking route to hit the market and glowing stream before your fingers freeze!",
+      "evidence": false,
+      "sources": [],
+      "in_post": "words"
+     },
+     {
+      "keyword": "cheonggye plaza light festival",
+      "hook": "Step into a glowing wonderland at the Cheonggye Plaza light festival that will warm your heart on cold winter nights.",
+      "evidence": false,
+      "sources": [],
+      "in_post": "words"
+     }
+    ],
+    "shorts": {
+     "title": "Seoul Lantern Festival & Christmas Market Hack",
+     "description": "Heading out for the seoul lantern festival 2026? Wondering about gwanghwamun christmas market dates or seoul lantern festival tickets? Don't freeze your fingers walking the wrong way. Find the full walking order and survival phrases on the blog, then test your skills at Virtual Seoul Café or check your energy at Campfire Korean Saju! #seoulwinter #koreatravel #seoultrip",
+     "hashtags": [
+      "#seoulwinter",
+      "#koreatravel",
+      "#seoultrip"
+     ]
+    },
+    "instagram": {
+     "caption": "Heading to seoul lantern festival 2026? Check gwanghwamun christmas market dates & seoul lantern festival tickets tips right now!\n\nTwo massive winter night events pop up right next to each other in central Seoul, but if you tackle them in the wrong sequence, the freezing stream wind will get you fast. Do you actually need a booking? Which spot closes first so you don't get locked out?\n\nGet the exact walking order, cold-weather hacks, and must-know Korean phrases on the blog at jhwlab.com. While you're there, practice ordering a warm drink at our Virtual Seoul Café or uncover your vibe at Campfire Korean Saju!"
+    },
+    "threads": {
+     "text": "Heading to Seoul this winter? Everyone is looking up the seoul lantern festival 2026, checking gwanghwamun christmas market dates, and asking about seoul lantern festival tickets.\n\nHere is the deal: both events are right next to each other, but walking them in the wrong order is a freezing mistake. One wraps up earlier than the other, and there is a trick to staying warm.\n\nCatch the walking route and survival Korean on jhwlab.com, then try the Virtual Seoul Café or Campfire Korean Saju!"
+    },
+    "shots": [
+     {
+      "no": 1,
+      "sec": 3,
+      "photo": "Cheonggyecheon stream glowing with colorful lanterns on a dark winter night",
+      "character": "Bundled up in a puffer jacket, walking along the stream looking amazed",
+      "caption": ""
+     },
+     {
+      "no": 2,
+      "sec": 4,
+      "photo": "Split view of festive wooden market stalls and glowing stream sculptures",
+      "character": "Looking back and forth between two map pins with a curious face",
+      "caption": "Planning your trip for seoul lantern festival 2026?"
+     },
+     {
+      "no": 3,
+      "sec": 4,
+      "photo": "Winter calendar on a phone screen with dates marked in December and January",
+      "character": "Scratching head while checking calendar alerts",
+      "caption": "Confused about gwanghwamun christmas market dates?"
+     },
+     {
+      "no": 4,
+      "sec": 4,
+      "photo": "Entrance gate of an outdoor festival with crowd walking in freely",
+      "character": "Shrugging with open hands and an easy smile",
+      "caption": "Wondering about seoul lantern festival tickets?"
+     },
+     {
+      "no": 5,
+      "sec": 4,
+      "photo": "Chilly mist rising over stream stones under festival streetlights",
+      "character": "Shivering, tucking hands into coat pockets to fight the chill",
+      "caption": "Walk the wrong route and your hands will freeze."
+     },
+     {
+      "no": 6,
+      "sec": 4,
+      "photo": "Steaming mug of hot americano inside a bright Korean cafe",
+      "character": "Holding a hot cup with both hands, smiling in relief",
+      "caption": "Get the local walking plan and hacks on jhwlab.com!"
+     },
+     {
+      "no": 7,
+      "sec": 3,
+      "photo": "Screen showing icons for virtual cafe practice and traditional fortune reading",
+      "character": "Waving enthusiastically and pointing toward the link",
+      "caption": "Try Virtual Seoul Café & Campfire Korean Saju today!"
+     }
+    ]
+   },
+   "totals": {
+    "tokens_in": 4235,
+    "tokens_out": 1358,
+    "cost_usd": 0.004665,
+    "sec": 182.5
+   },
+   "mode": "gemini",
+   "created": 1797233356.4338799,
+   "decision": null,
+   "error": null,
+   "issues": []
+  }
+ },
+ {
+  "url": "https://www.jhwlab.com/2026/12/blog-post.html",
+  "A": {
+   "title": "Namsan Tower Closing Jan–Mar 2027: Love Locks Removed, Plus My Memories There",
+   "setting": "A",
+   "keywords": [
+    {
+     "keyword": "namsan tower closing",
+     "hook": "",
+     "evidence": true,
+     "sources": [
+      "google"
+     ],
+     "in_post": "phrase"
+    },
+    {
+     "keyword": "seoul love locks removed",
+     "hook": "",
+     "evidence": false,
+     "sources": [],
+     "in_post": "words"
+    },
+    {
+     "keyword": "namsan seoul tower renovation",
+     "hook": "",
+     "evidence": false,
+     "sources": [],
+     "in_post": "words"
+    }
+   ],
+   "kw_evidence": "1/3",
+   "issues": [
+    "쇼츠 해시태그는 2~3개여야 한다 (현재 5개)",
+    "인스타 캡션 첫 125자에 키워드가 없다",
+    "첫 컷에는 자막을 넣지 않는다",
+    "컷 3 자막이 너무 길다"
+   ],
+   "n_issues": 4,
+   "usage": {
+    "tokens_in": 1923,
+    "tokens_out": 840,
+    "model": "gemini-3.8-flash",
+    "demo": false,
+    "cost_usd": 0.002677
+   },
+   "sec": 78.7,
+   "result": {
+    "keywords": [
+     "Namsan Tower closing",
+     "Seoul love locks removed",
+     "Namsan Seoul Tower renovation"
+    ],
+    "shorts": {
+     "title": "Goodbye, Namsan Love Locks! 🔒💔 Tower Closing 2027",
+     "description": "Namsan Seoul Tower is closing from January to March 2027 for a major renovation, and the iconic love locks will be removed permanently. Here is what travelers need to know!",
+     "hashtags": [
+      "#NamsanTower",
+      "#SeoulTravel",
+      "#KoreaTravel",
+      "#SeoulGuide",
+      "#LoveLocks"
+     ]
+    },
+    "instagram": {
+     "caption": "End of an era for Seoul lovers 🥺 Namsan Seoul Tower is temporarily closing from January to March 2027 for a major renovation—and the world-famous love locks are being permanently removed! 🔒❌\n\nDue to structural weight, rust, and environmental concerns, the fence of padlocks will be replaced with a brand-new attraction when the tower reopens next spring.\n\nKey takeaways for your trip:\n✨ Observatory closes: Jan–Mar 2027\n☕ Plaza cafes & restaurants: Remain open\n🏙️ Alternative night views: Seoul Sky or Naksan Park\n\nIf you hung a lock with someone special, visit before January 2027 to say your final goodbyes! 🌃 Tag someone you visited Namsan with 👇"
+    },
+    "threads": {
+     "text": "Heartbreaking news for K-drama fans and couples: Namsan Seoul Tower is closing for renovation from Jan to Mar 2027, and the iconic love locks are being permanently removed due to structural weight and rust. If you've ever locked your love there, visit before January to say goodbye! 🔒💔🗼"
+    },
+    "shots": [
+     {
+      "no": 1,
+      "sec": 3,
+      "photo": "Iconic wide angle shot of Namsan Seoul Tower illuminated against the night sky",
+      "character": "Narrator voiceover / on-screen host pointing up at the tower",
+      "caption": "Namsan Tower is closing, and the love locks are disappearing!"
+     },
+     {
+      "no": 2,
+      "sec": 3,
+      "photo": "Close-up slow pan of thousands of colorful padlocks hanging on the fence",
+      "character": "Host holding a colorful padlock",
+      "caption": "From Jan to Mar 2027, the tower is getting a massive renovation."
+     },
+     {
+      "no": 3,
+      "sec": 3,
+      "photo": "Detail shot showing heavy rust and layers of padlocks straining the fence railing",
+      "character": "Host explaining with serious expression",
+      "caption": "Due to safety weight limits and rust, the famous locks are being removed."
+     },
+     {
+      "no": 4,
+      "sec": 3,
+      "photo": "Shops and cafes lit up at Seoul Tower Plaza at the base of the tower",
+      "character": "Host smiling and showing the plaza area",
+      "caption": "Good news: Plaza restaurants and cafes at the bottom stay open!"
+     },
+     {
+      "no": 5,
+      "sec": 3,
+      "photo": "Breathtaking panoramic view of Seoul city lights at dusk from the observation deck",
+      "character": "Host waving goodbye toward the sunset/city view",
+      "caption": "Visit before January 2027 to see the classic view one last time!"
+     }
+    ]
+   }
+  },
+  "B": {
+   "id": "1ef70ca8",
+   "url": "https://www.jhwlab.com/2026/12/blog-post.html",
+   "status": "waiting_approval",
+   "round": 1,
+   "steps": [
+    {
+     "name": "글 가져오기",
+     "status": "done",
+     "round": 0
+    },
+    {
+     "name": "키워드 근거 확인(코드)",
+     "status": "done",
+     "round": 0
+    },
+    {
+     "name": "문구·영상 요청서",
+     "status": "done",
+     "round": 1
+    },
+    {
+     "name": "검수(코드)",
+     "status": "done",
+     "round": 1
+    }
+   ],
+   "log": [
+    {
+     "t": 0.3,
+     "step": "글 가져오기",
+     "event": "완료",
+     "sec": 0.3,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 58.0,
+     "step": "키워드 후보",
+     "event": "AI 호출",
+     "sec": 57.72,
+     "tokens_in": 1939,
+     "tokens_out": 432,
+     "cost_usd": 0.001662,
+     "note": "gemini-3.8-flash"
+    },
+    {
+     "t": 59.2,
+     "step": "키워드 근거 확인(코드)",
+     "event": "완료",
+     "sec": 58.87,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 75.3,
+     "step": "문구·영상 요청서",
+     "event": "AI 호출",
+     "sec": 16.1,
+     "tokens_in": 2187,
+     "tokens_out": 886,
+     "cost_usd": 0.002871,
+     "note": "gemini-3.8-flash"
+    },
+    {
+     "t": 75.3,
+     "step": "문구·영상 요청서",
+     "event": "완료",
+     "sec": 16.1,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 75.3,
+     "step": "검수(코드)",
+     "event": "완료",
+     "sec": 0.0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 75.3,
+     "step": "검수(코드)",
+     "event": "통과",
+     "sec": 0.0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    },
+    {
+     "t": 75.3,
+     "step": "사람 승인",
+     "event": "대기",
+     "sec": 0.0,
+     "tokens_in": 0,
+     "tokens_out": 0,
+     "cost_usd": 0.0,
+     "note": ""
+    }
+   ],
+   "result": {
+    "title": "Namsan Tower Closing Jan–Mar 2027: Love Locks Removed, Plus My Memories There",
+    "keywords": [
+     {
+      "keyword": "namsan tower closing dates",
+      "hook": "It breaks my heart to see the official Namsan Tower closing dates announced, meaning our cherished Seoul skyline is taking an unexpected break.",
+      "evidence": false,
+      "sources": [],
+      "in_post": "words"
+     },
+     {
+      "keyword": "seoul tower love locks",
+      "hook": "If you ever hung a padlock with someone special, hearing that the Seoul Tower love locks are being permanently removed feels like losing a piece of your youth.",
+      "evidence": true,
+      "sources": [
+       "google",
+       "youtube"
+      ],
+      "in_post": "words"
+     },
+     {
+      "keyword": "namsan tower renovation 2027",
+      "hook": "Finding out about the Namsan Tower renovation 2027 leaves me feeling so nostalgic for all the freezing winter dates spent up on that deck.",
+      "evidence": false,
+      "sources": [],
+      "in_post": "words"
+     },
+     {
+      "keyword": "namsan seoul tower tickets",
+      "hook": "Grab your Namsan Seoul Tower tickets before January arrives, because missing one last romantic view would leave you with pure regret.",
+      "evidence": true,
+      "sources": [
+       "google"
+      ],
+      "in_post": "none"
+     },
+     {
+      "keyword": "seoul tower observatory hours",
+      "hook": "Check the Seoul Tower observatory hours now before the winter shutdown, so you can catch that breathtaking, tear-jerking sunset one final time.",
+      "evidence": true,
+      "sources": [
+       "google"
+      ],
+      "in_post": "words"
+     },
+     {
+      "keyword": "namsan cable car hours",
+      "hook": "Checking the Namsan cable car hours brought back a flood of sweet dating memories, urging me to take that cozy ride up the mountain before the year ends.",
+      "evidence": true,
+      "sources": [
+       "google"
+      ],
+      "in_post": "words"
+     },
+     {
+      "keyword": "seoul night view spots",
+      "hook": "With our favorite tower going dark for months, searching for alternative Seoul night view spots feels bittersweet yet surprisingly exciting.",
+      "evidence": true,
+      "sources": [
+       "google"
+      ],
+      "in_post": "none"
+     },
+     {
+      "keyword": "ytn seoul tower reopening",
+      "hook": "Saying goodbye to our padlock hurts, but waiting for the official YTN Seoul Tower reopening fills me with hope for making brand new memories.",
+      "evidence": false,
+      "sources": [],
+      "in_post": "words"
+     }
+    ],
+    "shorts": {
+     "title": "Namsan Tower is closing soon? Love locks are going away!",
+     "description": "Planning to visit Seoul? Massive changes are coming to Namsan Tower from January to March 2027. Before grabbing namsan seoul tower tickets or checking seoul tower observatory hours, see what is happening to the famous seoul tower love locks on the blog at jhwlab.com. #NamsanTower #SeoulTravel #KoreaTrip",
+     "hashtags": [
+      "#NamsanTower",
+      "#SeoulTravel",
+      "#KoreaTrip"
+     ]
+    },
+    "instagram": {
+     "caption": "Big changes for seoul tower love locks, namsan seoul tower tickets, and seoul tower observatory hours you must know! 🚨\n\nIf Namsan Tower is on your Seoul bucket list, you need to hear this: the tower observatory is shutting down for about three months between January and March 2027 for a major revamp, and the iconic love locks are being taken down for safety and environmental reasons.\n\nWondering what stays open, how to plan your visit before the shutdown, and what Korean phrases you will actually need up there? Catch the full details on the blog at jhwlab.com.\n\nWhile you are there, stop by the Virtual Seoul Café to practice real Korean cafe conversations, or check Campfire Korean Saju to see your energy reading!"
+    },
+    "threads": {
+     "text": "If you are planning a trip to Seoul, heads up: Namsan Tower is closing for about three months from January to March 2027. The famous seoul tower love locks are being removed too! Wondering how this affects seoul tower observatory hours and when to grab namsan seoul tower tickets before the closure? Check the full breakdown on jhwlab.com, practice ordering in Korean at the Virtual Seoul Café, or unwind at Campfire Korean Saju."
+    },
+    "shots": [
+     {
+      "no": 1,
+      "sec": 3,
+      "photo": "Panoramic wide shot of Namsan Seoul Tower glowing under the evening sky",
+      "character": "Curious face, pointing upward toward the tower",
+      "caption": ""
+     },
+     {
+      "no": 2,
+      "sec": 3,
+      "photo": "Close-up of thousands of colorful padlocks hanging on the fence",
+      "character": "Shocked expression with hands on cheeks",
+      "caption": "The famous seoul tower love locks are actually getting removed!"
+     },
+     {
+      "no": 3,
+      "sec": 4,
+      "photo": "Official notice graphic highlighting January to March 2027 renovation",
+      "character": "Holding a calendar, nodding seriously",
+      "caption": "The tower shuts down for 3 months starting January 2027."
+     },
+     {
+      "no": 4,
+      "sec": 3,
+      "photo": "View of the observatory deck and ticket booth area at Namsan",
+      "character": "Checking phone screen curiously",
+      "caption": "Need namsan seoul tower tickets or seoul tower observatory hours?"
+     },
+     {
+      "no": 5,
+      "sec": 4,
+      "photo": "Cozy Korean cafe interior setup with conversation speech bubbles",
+      "character": "Holding a warm coffee cup, smiling warmly",
+      "caption": "Find all the details on jhwlab.com and try the Virtual Seoul Café!"
+     },
+     {
+      "no": 6,
+      "sec": 3,
+      "photo": "Night view of Seoul with a campfire graphic overlay for Saju",
+      "character": "Waving friendly goodbye next to a cozy campfire",
+      "caption": "Explore Campfire Korean Saju on jhwlab.com before your Seoul trip!"
+     }
+    ]
+   },
+   "totals": {
+    "tokens_in": 4126,
+    "tokens_out": 1318,
+    "cost_usd": 0.004533,
+    "sec": 75.3
+   },
+   "mode": "gemini",
+   "created": 1797233622.1011536,
+   "decision": null,
+   "error": null,
+   "issues": []
+  }
+ }
+]
