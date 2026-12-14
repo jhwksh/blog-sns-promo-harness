@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "post": {
+    "url": "https://www.jhwlab.com/2026/12/deoksugung-palace-night-walk-stone-wall-road.html",
+    "title": "Deoksugung Palace night walk and stone wall road",
+    "slug": "20261214_deoksugung"
+  },
+  "items": [
+    {
+      "id": "shorts-1",
+      "platform": "youtube_shorts",
+      "type": "video",
+      "size": "1080x1920",
+      "duration_sec": 25,
+      "source_preference": "ai",
+      "keywords": ["deoksugung palace at night", "seoul palace at night", "deoksugung seokjojeon at night"],
+      "avoid": ["real person's face", "any text or letters inside the video", "brand logos", "real photos of identifiable people"],
+      "shots": [
+        {
+          "no": 1, "sec": 2,
+          "visual": "Dusk blue hour. A slow push forward through an old Korean palace gate toward warm lights ahead.",
+          "caption": "",
+          "camera": "slow dolly forward through the gate",
+          "subject_motion": "warm lanterns and lamps light up one by one",
+          "light_change": "blue hour deepening to night",
+          "emotion": "anticipation",
+          "loop": false,
+          "text_free": true,
+          "prompt_en": "A slow dolly forward through a traditional Korean palace gate at blue hour, warm lanterns lighting up one by one along the path ahead, dark stone ground, soft haze, cinematic fine art photography, shallow depth of field, vertical 9:16, no text no letters no words no numbers."
+        },
+        {
+          "no": 2, "sec": 4,
+          "visual": "Tracking behind a lone visitor in a long coat (seen from behind, no face) walking a quiet palace path. Tiled roofs glow warm. Visitor slows down, looking up.",
+          "caption": "POV: Seoul, night, an old palace, and skyscrapers right behind it.",
+          "camera": "handheld follow from behind",
+          "subject_motion": "visitor walks, slows, tilts head up; breath visible in cold air",
+          "light_change": "warm roof lighting against dark sky",
+          "emotion": "quiet wonder",
+          "loop": false,
+          "text_free": false,
+          "prompt_en": "Handheld tracking shot from behind a lone visitor in a long coat walking a quiet traditional Korean palace path at night, curved tiled roofs lit warm, visible breath in cold air, visitor slows and looks up, no face visible, cinematic, shallow depth of field, vertical 9:16, no text no letters no words no numbers."
+        },
+        {
+          "no": 3, "sec": 4,
+          "visual": "Camera tilts up to reveal a Western-style stone hall, softly lit, standing among the palace grounds. The visitor stops, a small surprised pause (shoulders lift, head turns).",
+          "caption": "",
+          "camera": "slow tilt up",
+          "subject_motion": "visitor stops, shoulders lift in surprise",
+          "light_change": "stone facade lights glow brighter",
+          "emotion": "surprise",
+          "loop": false,
+          "text_free": true,
+          "prompt_en": "A slow tilt up revealing a Western-style neoclassical stone hall softly lit at night inside a Korean palace compound, a visitor seen from behind stops and lifts their shoulders in surprise, stone columns, warm glow, cinematic, vertical 9:16, no text no letters no words no numbers."
+        },
+        {
+          "no": 4, "sec": 5,
+          "visual": "One wide frame: curved palace roofs in the foreground, the stone hall in the middle, glass skyscrapers glowing behind. Gentle slow push-in.",
+          "caption": "Old Seoul. New Seoul. One frame.",
+          "camera": "slow push-in on a wide frame",
+          "subject_motion": "city lights twinkle behind the roofs",
+          "light_change": "skyscraper windows flicker on",
+          "emotion": "awe",
+          "loop": false,
+          "text_free": false,
+          "prompt_en": "A wide night frame: traditional curved palace roofs in the foreground, a lit Western-style stone hall in the middle, modern glass skyscrapers glowing behind, slow push-in, city lights twinkling, cinematic fine art photography, vertical 9:16, no text no letters no words no numbers."
+        },
+        {
+          "no": 5, "sec": 5,
+          "visual": "Quiet winter path. Soft leaves and cold breath drifting. The visitor smiles to themselves (seen from the side, face blurred or turned away) and keeps walking.",
+          "caption": "",
+          "camera": "static, then slow pan",
+          "subject_motion": "leaves drift, breath mist, visitor walks on",
+          "light_change": "lamp light flickers softly",
+          "emotion": "calm happiness",
+          "loop": false,
+          "text_free": true,
+          "prompt_en": "A quiet winter palace path at night, dry leaves drifting, cold breath mist, a visitor in a long coat walking on, face turned away, warm lamp light on stone, cinematic, shallow depth of field, vertical 9:16, no text no letters no words no numbers."
+        },
+        {
+          "no": 6, "sec": 5,
+          "visual": "Open ending: the visitor walks toward a softly lit doorway of the stone hall, stops at the threshold. Cut before we see inside.",
+          "caption": "Want inside? Check the blog first.",
+          "camera": "slow follow, then hold",
+          "subject_motion": "visitor stops at the threshold; door light spills out",
+          "light_change": "light spilling from the doorway",
+          "emotion": "curiosity",
+          "loop": false,
+          "text_free": false,
+          "prompt_en": "A visitor seen from behind walks toward the softly lit doorway of a Western-style stone hall at night and stops at the threshold, warm light spilling out, the interior not shown, cinematic, vertical 9:16, no text no letters no words no numbers."
+        }
+      ]
+    },
+    {
+      "id": "insta-card-1",
+      "platform": "instagram",
+      "type": "image",
+      "size": "1080x1350",
+      "source_preference": "ai",
+      "optional": true,
+      "keywords": ["deoksugung palace at night", "seoul palace at night"],
+      "prompt_en": "A wide night view of a traditional Korean palace: curved tiled roofs in the foreground, a softly lit Western-style stone hall in the middle, and modern glass skyscrapers glowing behind them. Calm winter night, a faint mist near the ground, warm lights against a deep blue sky. Cinematic fine art photography, shallow depth of field, 4:5 portrait aspect ratio, no text no letters no words no numbers.",
+      "overlay_text": "Old Seoul. New Seoul. One frame.",
+      "overlay_sub": "jhwlab.com",
+      "avoid": ["real person's face", "any text or letters inside the image"]
+    }
+  ]
+}

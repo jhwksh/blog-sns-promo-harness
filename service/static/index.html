@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>블로그 SNS 홍보 하네스</title>
+<style>
+body{font-family:system-ui,"Malgun Gothic",sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#222}
+h1{font-size:22px}h2{font-size:16px;margin:20px 0 6px}
+input,textarea{width:100%;padding:8px;box-sizing:border-box;font:inherit;border:1px solid #bbb;border-radius:6px}
+button{padding:8px 16px;border:0;border-radius:6px;background:#2d6cdf;color:#fff;font:inherit;cursor:pointer}
+button.no{background:#c0392b}button.ok{background:#1e8449}button:disabled{opacity:.4}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#eee}
+.demo{background:#ffe9a8}.steps div{padding:4px 0}.done{color:#1e8449}.failed{color:#c0392b}.running{color:#2d6cdf}
+table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid #ddd;padding:4px 6px;text-align:left}
+pre{white-space:pre-wrap;background:#f6f6f6;padding:8px;border-radius:6px;font-size:13px}
+.issue{color:#c0392b}.box{border:1px solid #ddd;border-radius:8px;padding:10px;margin-top:8px}
+</style></head><body>
+<h1>블로그 → SNS 홍보 패키지 <span id="mode" class="badge"></span></h1>
+<p>블로그 글 주소를 넣으면 키워드·문구·영상 요청서를 만들고, <b>사람이 승인해야</b> 끝납니다. 게시는 하지 않습니다.</p>
+<input id="url" placeholder="블로그 글 주소 (https://...)" value="">
+<details><summary>주소로 글을 못 읽을 때: 글 본문 붙여넣기</summary><textarea id="text" rows="5"></textarea></details>
+<p><button id="go" onclick="start()">만들기</button></p>
+<div id="out" style="display:none">
+<h2>진행 <span id="st" class="badge"></span></h2><div class="steps" id="steps"></div>
+<h2>실행 기록 (시간·토큰·비용)</h2><div id="tot"></div><table id="log"></table>
+<h2>검수 결과</h2><div id="issues"></div>
+<h2>결과</h2><div id="res"></div>
+<div class="box" id="appr" style="display:none"><b>사람 승인</b> — 내용을 직접 읽고 결정하세요.
+<input id="reason" placeholder="반려 사유 (선택)" style="margin:6px 0">
+<button class="ok" onclick="decide(true)">승인</button> <button class="no" onclick="decide(false)">반려</button></div>
+</div>
+<script>
+let rid=null,timer=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+fetch('/api/info').then(r=>r.json()).then(i=>{$('mode').textContent=i.mode==='demo'?'DEMO 모드(AI 키 없음)':'AI: '+i.model;if(i.mode==='demo')$('mode').className='badge demo'});
+async function start(){
+  const r=await fetch('/api/start',{method:'POST',body:JSON.stringify({url:$('url').value,text:$('text').value})});
+  const j=await r.json(); if(!j.id){alert(j.error);return}
+  rid=j.id;$('out').style.display='block';$('go').disabled=true;clearInterval(timer);timer=setInterval(poll,1000);poll();
+}
+async function decide(a){await fetch('/api/decide/'+rid,{method:'POST',body:JSON.stringify({approve:a,reason:$('reason').value})});poll()}
+const NAMES={running:'진행 중',waiting_approval:'사람 승인 대기',approved:'승인됨',rejected:'반려됨',failed:'중단됨'};
+async function poll(){
+  const run=await (await fetch('/api/run/'+rid)).json();
+  $('st').textContent=NAMES[run.status]||run.status;
+  $('steps').innerHTML=run.steps.map(s=>`<div class="${s.status}">${s.status==='done'?'✔':s.status==='failed'?'✖':'…'} ${esc(s.name)}${s.round>1?' (고침 '+(s.round-1)+'번째)':''}</div>`).join('');
+  const t=run.totals;
+  $('tot').innerHTML=`총 ${t.sec}초 · 입력 ${t.tokens_in} / 출력 ${t.tokens_out} 토큰 · 추정 비용 $${t.cost_usd}`+(run.mode==='demo'?' <span class="badge demo">DEMO: 토큰은 추정, 비용 0</span>':'');
+  $('log').innerHTML='<tr><th>초</th><th>단계</th><th>사건</th><th>걸린 시간</th><th>토큰 in/out</th><th>비용$</th><th>메모</th></tr>'+run.log.map(l=>`<tr><td>${l.t}</td><td>${esc(l.step)}</td><td>${esc(l.event)}</td><td>${l.sec}</td><td>${l.tokens_in}/${l.tokens_out}</td><td>${l.cost_usd}</td><td>${esc(l.note)}</td></tr>`).join('');
+  $('issues').innerHTML=run.issues.length?run.issues.map(i=>`<div class="issue">⚠ ${esc(i)}</div>`).join(''):(run.steps.some(s=>s.name==='검수(코드)'&&s.status==='done')?'이슈 없음':'');
+  const r=run.result;let h='';
+  if(r.keywords)h+='<h3>키워드 (코드가 자동완성으로 확인)</h3><table><tr><th>키워드</th><th>검색 근거</th><th>글에 있음</th></tr>'+r.keywords.map(k=>`<tr><td>${esc(k.keyword)}</td><td>${k.evidence?'✔ '+k.sources.join(','):'✖ 근거 없음'}</td><td>${k.in_post}</td></tr>`).join('')+'</table>';
+  if(r.shorts)h+=`<h3>쇼츠</h3><pre>${esc(r.shorts.title)}\n${esc(r.shorts.description)}</pre>`;
+  if(r.instagram)h+=`<h3>인스타</h3><pre>${esc(r.instagram.caption)}</pre>`;
+  if(r.threads)h+=`<h3>스레드 (${r.threads.text.length}자)</h3><pre>${esc(r.threads.text)}</pre>`;
+  if(r.shots)h+='<h3>영상 요청서</h3><table><tr><th>컷</th><th>초</th><th>사진</th><th>캐릭터</th><th>자막</th></tr>'+r.shots.map(s=>`<tr><td>${s.no}</td><td>${s.sec}</td><td>${esc(s.photo)}</td><td>${esc(s.character)}</td><td>${esc(s.caption)}</td></tr>`).join('')+'</table>';
+  $('res').innerHTML=h;
+  $('appr').style.display=run.status==='waiting_approval'?'block':'none';
+  if(run.error)$('issues').innerHTML+=`<div class="issue">중단 사유: ${esc(run.error)}</div>`;
+  if(['approved','rejected','failed'].includes(run.status)){clearInterval(timer);$('go').disabled=false}
+}
+</script></body></html>

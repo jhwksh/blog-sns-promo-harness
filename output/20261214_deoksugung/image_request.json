@@ -1,0 +1,94 @@
+{
+  "version": 3,
+  "post": {
+    "url": "https://www.jhwlab.com/2026/12/deoksugung-palace-night-walk-stone-wall-road.html",
+    "title": "Deoksugung Palace night walk and stone wall road",
+    "slug": "20261214_deoksugung"
+  },
+  "items": [
+    {
+      "id": "shorts-1",
+      "platform": "youtube_shorts",
+      "type": "video",
+      "size": "1080x1920",
+      "fps": 30,
+      "duration_sec": 25,
+      "source_preference": "own_photos",
+      "keywords": ["deoksugung palace", "deoksugung palace tickets", "deoksugung palace hours"],
+      "avoid": ["any face of a real person", "readable signs inside the frame", "brand logos", "claiming it is night or winter"],
+      "note": "Daytime summer photos by the blog author. Motion is made by code (tools/make_video.py): crop boxes in original pixels, linear move from crop_start to crop_end with ease. crop box: x,y = top-left, h = height; width = h*9/16.",
+      "shots": [
+        {
+          "no": 1, "sec": 3,
+          "source_photo": "images/s1_corridor.jpg",
+          "visual": "Painted eaves, red pillar, stone path. Crop on the right side so both Do Not Enter signs stay out of frame.",
+          "caption": "",
+          "crop_start": {"x": 2620, "y": 0, "h": 2500},
+          "crop_end": {"x": 2700, "y": 0, "h": 2240},
+          "emotion": "anticipation",
+          "loop": false,
+          "text_free": true
+        },
+        {
+          "no": 2, "sec": 4,
+          "source_photo": "images/s2_hall_lawn.jpg",
+          "visual": "Dark tiled roofs and a lawn. Office towers come into frame in the second half of the pan.",
+          "caption": "Deoksugung Palace. With office towers right behind it.",
+          "caption_from": 1.6,
+          "crop_start": {"x": 700, "y": 0, "h": 3024},
+          "crop_end": {"x": 2331, "y": 0, "h": 3024},
+          "emotion": "curiosity",
+          "loop": false,
+          "text_free": false
+        },
+        {
+          "no": 3, "sec": 5,
+          "source_photo": "images/s3_junghwajeon_towers.jpg",
+          "visual": "Traditional hall roof with towers on the left, slow push-in that keeps the towers in frame.",
+          "caption": "Old Seoul. New Seoul. One frame.",
+          "caption_from": 0.5,
+          "crop_start": {"x": 500, "y": 0, "h": 3024},
+          "crop_end": {"x": 620, "y": 300, "h": 2520},
+          "emotion": "awe",
+          "loop": false,
+          "text_free": false
+        },
+        {
+          "no": 4, "sec": 6,
+          "source_photo": "images/s4_seokjojeon.jpg",
+          "visual": "Painted eaves above, Western stone columns below. Tilt down from the eaves to the stone hall.",
+          "caption": "A Western stone hall. Inside a Korean palace.",
+          "caption_from": 0.8,
+          "crop_start": {"x": 1000, "y": 0, "h": 2520},
+          "crop_end": {"x": 1000, "y": 504, "h": 2520},
+          "emotion": "surprise",
+          "loop": false,
+          "text_free": false
+        },
+        {
+          "no": 5, "sec": 4,
+          "source_photo": "images/s5_teal_door.jpg",
+          "visual": "Teal lattice doors and the open hall. Crop stays above the Do Not Enter sign.",
+          "caption": "",
+          "crop_start": {"x": 1300, "y": 0, "h": 2500},
+          "crop_end": {"x": 1550, "y": 0, "h": 2200},
+          "emotion": "curiosity",
+          "loop": false,
+          "text_free": true
+        },
+        {
+          "no": 6, "sec": 3,
+          "source_photo": "images/s4_seokjojeon.jpg",
+          "visual": "Pull back from the stone hall. End open.",
+          "caption": "Hours, tickets, booking: on the blog.\njhwlab.com",
+          "caption_from": 0.3,
+          "crop_start": {"x": 1000, "y": 504, "h": 2520},
+          "crop_end": {"x": 1100, "y": 0, "h": 3024},
+          "emotion": "open",
+          "loop": false,
+          "text_free": false
+        }
+      ]
+    }
+  ]
+}

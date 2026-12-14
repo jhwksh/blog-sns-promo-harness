@@ -1,0 +1,24 @@
+{
+  "post_url": "https://www.jhwlab.com/2026/12/deoksugung-palace-night-walk-stone-wall-road.html",
+  "candidates": [
+    {
+      "keyword": "deoksugung palace at night",
+      "situation_keyword": "things to do in seoul at night",
+      "hook_type": "situation",
+      "emotion": "quiet",
+      "hook": "Dinner's done. One quiet palace is still open."
+    },
+    {
+      "keyword": "deoksugung palace changing of the guard",
+      "hook_type": "curiosity",
+      "emotion": "anticipation",
+      "hook": "The guards change. Do you know when?"
+    },
+    {
+      "keyword": "deoksugung unicorn rainbow festival",
+      "hook_type": "emotion",
+      "emotion": "joy",
+      "hook": "(일부러 넣은 가짜 키워드: 근거가 없어서 걸러져야 함)"
+    }
+  ]
+}

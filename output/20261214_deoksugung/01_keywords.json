@@ -1,0 +1,79 @@
+{
+  "post_url": "https://www.jhwlab.com/2026/12/deoksugung-palace-night-walk-stone-wall-road.html",
+  "candidates": [
+    {
+      "keyword": "deoksugung palace at night",
+      "situation_keyword": "things to do in seoul at night",
+      "hook_type": "situation",
+      "emotion": "relief",
+      "hook": "Dinner's done in Seoul? One palace keeps its gates open after dark.",
+      "hook_ko": "서울에서 저녁 다 먹었어요? 해가 진 뒤에도 문을 열어두는 궁이 하나 있어요."
+    },
+    {
+      "keyword": "seoul palace at night",
+      "situation_keyword": "where to go in seoul at night",
+      "hook_type": "situation",
+      "emotion": "anticipation",
+      "hook": "No plan for tonight in Seoul? A palace walk needs no night booking.",
+      "hook_ko": "서울에서 오늘 밤 계획이 없나요? 궁궐 산책은 야간 예약이 필요 없어요."
+    },
+    {
+      "keyword": "deoksugung stone wall road",
+      "hook_type": "curiosity",
+      "emotion": "intrigue",
+      "hook": "Locals say couples who walk Deoksugung's stone wall road break up. Where did that start?",
+      "hook_ko": "덕수궁 돌담길을 같이 걸은 연인은 헤어진다는 말이 있어요. 그 말은 어디서 시작됐을까요?"
+    },
+    {
+      "keyword": "deoksugung palace tickets",
+      "hook_type": "curiosity",
+      "emotion": "surprise",
+      "hook": "Some visitors get into Deoksugung free, just because of what they're wearing.",
+      "hook_ko": "어떤 방문객은 입은 옷 덕분에 덕수궁에 무료로 들어가요."
+    },
+    {
+      "keyword": "deoksugung palace hours",
+      "hook_type": "loss",
+      "emotion": "regret",
+      "hook": "Pick the wrong day for Deoksugung and you'll find the gates shut.",
+      "hook_ko": "날을 잘못 고르면 덕수궁 문이 닫혀 있는 걸 보게 돼요."
+    },
+    {
+      "keyword": "deoksugung palace changing of the guard",
+      "hook_type": "loss",
+      "emotion": "disappointment",
+      "hook": "Visiting in deep winter for the guard ceremony? Bitter cold can cancel it.",
+      "hook_ko": "한겨울에 수문장 교대식 보러 가나요? 혹한에는 취소될 수 있어요."
+    },
+    {
+      "keyword": "deoksugung seokjojeon at night",
+      "hook_type": "emotion",
+      "emotion": "awe",
+      "hook": "A lit stone hall, old palace roofs, and skyscrapers behind them: Seokjojeon at night.",
+      "hook_ko": "불 밝힌 석조 건물, 오래된 궁궐 지붕, 그 뒤의 고층 빌딩. 밤의 석조전이에요."
+    },
+    {
+      "keyword": "deoksugung palace winter",
+      "situation_keyword": "seoul at night",
+      "hook_type": "emotion",
+      "emotion": "quiet",
+      "hook": "Winter night, quiet palace paths, city towers glowing over old roofs.",
+      "hook_ko": "겨울밤, 조용한 궁궐 길, 오래된 지붕 위로 빛나는 도시의 빌딩들."
+    },
+    {
+      "keyword": "deoksugung palace",
+      "hook_type": "twist",
+      "emotion": "surprise",
+      "hook": "Seoul's smallest main palace hides a Western-style stone hall inside.",
+      "hook_ko": "서울 주요 궁궐 중 가장 작은 궁 안에 서양식 석조 건물이 숨어 있어요."
+    },
+    {
+      "keyword": "deoksugung stonewall walkway",
+      "situation_keyword": "free things to do in seoul",
+      "hook_type": "twist",
+      "emotion": "playful",
+      "hook": "Walking Deoksugung's stone wall road costs nothing. The legend says it might cost your relationship.",
+      "hook_ko": "덕수궁 돌담길 산책은 돈이 안 들어요. 그런데 전설에 따르면 연애를 잃을 수도 있대요."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"out": "C:\\Users\\모두의연구소\\Documents\\공부\\sns-promo-harness\\output\\20261214_deoksugung\\images\\shorts-1.mp4", "frames": 750, "seconds": 25.0, "size": "1080x1920", "run_sec": 121.4}

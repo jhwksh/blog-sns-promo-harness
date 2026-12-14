@@ -1,0 +1,11 @@
+.env
+*.key
+__pycache__/
+*.pyc
+# 사용자 원본 사진·영상·그림은 저장소에 올리지 않는다
+output/**/images/*.jpg
+output/**/images/*.mp4
+output/**/images/chars/
+output/**/images/_frames/
+# 버린 초기 버전(사생활 내용 포함)은 올리지 않는다
+output/**/_prev_*/
