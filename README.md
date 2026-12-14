@@ -4,7 +4,7 @@
 
 - 배포 주소: https://blog-sns-promo-harness.onrender.com (무료 서버라 첫 접속에 50초쯤 걸릴 수 있다)
 - 문서: [PRD](docs/PRD.md) · [평가](docs/EVAL.md) (원자료: docs/eval/eval_raw.json) · [인수인계](docs/HANDOFF.md)
-- 스크린샷: `docs/screenshots/` (배포 후 추가)
+- 스크린샷: [진행·실행 기록](docs/screenshots/01_progress_and_log.png) · [키워드·문구](docs/screenshots/02_keywords_and_copy.png) · [영상 요청서·승인 버튼](docs/screenshots/03_shots_and_approval.png)
 
 ## 왜 만들었나
 블로그에 사람을 모으려고 SNS 홍보를 하는데, 키워드 조사·문구·검수가 매번 오래 걸리고 AI가 없는 숫자나 검색어를 지어낸다. 그래서 **창작은 AI, 사실 확인은 코드**로 나눴다.
