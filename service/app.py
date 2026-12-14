@@ -48,6 +48,11 @@ class H(BaseHTTPRequestHandler):
             if not url and not b.get("text"):
                 return self._send(400, {"error": "블로그 주소를 입력하세요"})
             return self._send(200, {"id": runner.new_run(url, b.get("text", ""))["id"]})
+        if self.path == "/api/baseline":
+            try:
+                return self._send(200, runner.baseline(str(b.get("url", "")).strip(), b.get("text", "")))
+            except Exception as e:  # noqa: BLE001
+                return self._send(500, {"error": str(e)})
         if self.path.startswith("/api/decide/"):
             ok = runner.decide(self.path.rsplit("/", 1)[1], bool(b.get("approve")), str(b.get("reason", ""))[:300])
             return self._send(200 if ok else 409, {"ok": ok})

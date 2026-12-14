@@ -161,3 +161,22 @@ def _demo_result(title, kws, rnd):
             "instagram": {"caption": f"{k} — I almost melted. Blog has what I wish I knew. Virtual Seoul Café: jhwlab.com"},
             "threads": {"text": f"Too hot for {k}? Read the blog before you go. And if you're done with the sun, my Virtual Seoul Café at jhwlab.com is air-conditioned (it's online)."},
             "shots": [{"no": i + 1, "sec": a, "photo": b, "character": c, "caption": d} for i, (a, b, c, d) in enumerate(shots)]}
+
+
+def baseline(url, pasted=""):
+    """설정 A(기준선): 규칙 없이 한 줄 요청 → 같은 코드 검수·키워드 확인으로 채점한다. 되돌림·승인은 없다."""
+    t0 = time.time()
+    post = tools.fetch_post(url, pasted)
+    prompt = ("Write SNS promo content for this blog post. Answer only in JSON: "
+              '{"keywords":["3 search keywords"],"shorts":{"title":"","description":"","hashtags":[]},'
+              '"instagram":{"caption":""},"threads":{"text":""},'
+              '"shots":[{"no":1,"sec":3,"photo":"","character":"","caption":""}]}\n\n'
+              f"Title: {post['title']}\n{post['text'][:7000]}")
+    data, usage = llm.call_json(prompt, "baseline", {"keywords": [], "shorts": {}, "instagram": {}, "threads": {}, "shots": []})
+    kws = [str(k) for k in data.get("keywords", [])][:3]
+    ver = tools.verify_keywords([{"keyword": k, "hook": ""} for k in kws], post["text"]) if kws else []
+    rv = tools.review(data, post["text"], kws)
+    ok_kw = sum(1 for v in ver if v["evidence"])
+    return {"title": post["title"], "setting": "A", "keywords": ver, "kw_evidence": f"{ok_kw}/{len(ver)}",
+            "issues": rv["issues"], "n_issues": len(rv["issues"]), "usage": usage,
+            "sec": round(time.time() - t0, 1), "result": data}
